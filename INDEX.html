@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriVision - Plant Disease Detection System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main App Container -->
+    <div id="app-container">
+        <header>
+            <div class="header-content">
+                <h1>🌿 FieldVision</h1>
+                <p>Plant Disease Detection System</p>
+            </div>
+        </header>
+
+        <main>
+            <div id="main-container">
+                <section id="upload-section">
+                    <h2>Upload Plant Leaf Image</h2>
+                    <div id="upload-area">
+                        <input type="file" id="image-upload" accept="image/*">
+                        <label for="image-upload" id="upload-label">
+                            <div id="upload-icon">📸</div>
+                            <p>Click to upload or drag and drop an image</p>
+                        </label>
+                    </div>
+                    <div id="image-preview" style="display: none;">
+                        <img id="preview-img" src="" alt="Uploaded Image">
+                        <div id="button-group">
+                            <button id="analyze-btn">Analyze Image</button>
+                            <button id="reset-btn" type="button">Reset</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="results-section" style="display: none;">
+                    <h2>Analysis Results</h2>
+                    <div id="results">
+                        <div class="result-item">
+                            <h3>Disease Name:</h3>
+                            <p id="disease-name"></p>
+                        </div>
+                        <div class="result-item">
+                            <h3>Confidence Level:</h3>
+                            <p id="confidence"></p>
+                        </div>
+                        <div class="result-item">
+                            <h3>Severity Level:</h3>
+                            <p id="severity"></p>
+                        </div>
+                        <div class="result-item">
+                            <h3>Possible Causes:</h3>
+                            <p id="causes"></p>
+                        </div>
+                        <div class="result-item">
+                            <h3>Suggested Treatment:</h3>
+                            <p id="treatment"></p>
+                        </div>
+                        <div class="result-item">
+                            <h3>Prevention Methods:</h3>
+                            <p id="prevention"></p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 FieldVision. Promoting smarter farming decisions.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
